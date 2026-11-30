@@ -50,6 +50,7 @@ canvas#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0}
 .sp .n{font-size:50px;font-weight:900;line-height:1.05}
 .sp .r{font-size:26px;color:var(--g1);margin-top:10px}
 .pill{display:inline-block;margin-top:56px;padding:18px 40px;border:2px solid rgba(255,255,255,.35);border-radius:999px;font-size:30px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+#fshint{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:9;background:rgba(241,95,54,.95);color:#000;font-family:var(--font);font-weight:900;font-size:22px;letter-spacing:.08em;padding:14px 28px;border-radius:999px;transition:opacity .6s;opacity:0;pointer-events:none}
 #help{position:fixed;right:24px;bottom:24px;z-index:9;background:rgba(0,0,0,.88);border:1px solid #333;padding:22px 26px;font-size:15px;line-height:1.8;color:#ccc;display:none;border-radius:8px;cursor:default}
 #help b{color:var(--orange)}
 </style>
@@ -65,9 +66,10 @@ canvas#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0}
   </div>
   <div id="progress"><i></i></div>
 </div>
+<div id="fshint">Press OK / Enter or click for full screen</div>
 <div id="help">
   <b>Beyond the Ordinary · Countdown</b><br>
-  <b>→ / ←</b> siguiente / anterior · <b>Espacio</b> pausa<br>
+  <b>→ / ←</b> siguiente / anterior · <b>P</b> pausa · <b>OK/Enter o clic</b> pantalla completa<br>
   <b>F</b> pantalla completa · <b>H</b> mostrar / ocultar ayuda
 </div>
 <script>
@@ -177,13 +179,20 @@ function tick(){const n=new Date();$('#clock').textContent=n.toLocaleDateString(
 setInterval(tick,1000);tick();
 function loop(now){if(!paused){const p=Math.min(1,(now-t0)/dur);bar.style.width=(p*100)+'%';if(p>=1)show(1)}else t0=now-parseFloat(bar.style.width||0)/100*dur;requestAnimationFrame(loop)}
 show(1);requestAnimationFrame(loop);
-// Reload every 6 hours to keep a multi-day kiosk fresh
-setTimeout(()=>location.reload(),6*3600*1000);
 addEventListener('keydown',e=>{const k=e.key.toLowerCase();
   if(k==='arrowright')show(1);else if(k==='arrowleft')show(-1);
-  else if(k===' '){paused=!paused;e.preventDefault()}
+  else if(k==='p'){paused=!paused}
   else if(k==='f'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
   else if(k==='h'){const h=$('#help');h.style.display=h.style.display==='block'?'none':'block';document.body.style.cursor=h.style.display==='block'?'default':'none'}});
+
+/* Full screen from a click, Enter or the TV remote's OK button (hides the browser bar on smart TVs) */
+function goFull(){const el=document.documentElement;const rq=el.requestFullscreen||el.webkitRequestFullscreen||el.msRequestFullscreen;if(rq&&!(document.fullscreenElement||document.webkitFullscreenElement)){try{const p=rq.call(el);if(p&&p.catch)p.catch(()=>{})}catch(e){}}}
+addEventListener('click',goFull);
+addEventListener('keydown',e=>{if(e.key==='Enter'||e.keyCode===13||e.key===' ')goFull()});
+const hint=document.getElementById('fshint');
+function hintUpdate(){const fs=!!(document.fullscreenElement||document.webkitFullscreenElement)||(innerHeight>=screen.height-2);hint.style.opacity=fs?0:1}
+document.addEventListener('fullscreenchange',hintUpdate);document.addEventListener('webkitfullscreenchange',hintUpdate);addEventListener('resize',hintUpdate);
+hintUpdate();setInterval(hintUpdate,5000);
 // test: ?scene=n  ·  ?now=2026-12-02T15:00
 const q=new URLSearchParams(location.search);if(q.get('scene')){idx=+q.get('scene')-1;show(1);paused=true}
 </script>
