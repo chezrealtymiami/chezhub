@@ -1,78 +1,36 @@
 {
-  "lastUpdated": "2026-11-30T10:50:34.740Z",
+  "lastUpdated": "2026-12-01T10:50:35.085Z",
   "birthdays": [
     {
-      "name": "Jessica Alvarez-Ducos",
-      "firstName": "Jessica",
+      "name": "Mariana De Barros",
+      "firstName": "Mariana",
       "team": "Chez",
-      "month": "November",
-      "day": 3,
-      "dateStr": "November 3",
-      "daysUntil": 0,
-      "isToday": true
+      "month": "December",
+      "day": 11,
+      "dateStr": "December 11",
+      "daysUntil": 9,
+      "isToday": false
     },
     {
-      "name": "Maria A. Rodriguez",
-      "firstName": "Maria A.",
-      "team": "Admin",
-      "month": "November",
-      "day": 5,
-      "dateStr": "November 5",
-      "daysUntil": 0,
-      "isToday": true
-    },
-    {
-      "name": "Patricia Monteagudo",
-      "firstName": "Patricia",
-      "team": "Elev8",
-      "month": "November",
-      "day": 16,
-      "dateStr": "November 16",
-      "daysUntil": 0,
-      "isToday": true
-    },
-    {
-      "name": "Abdallah Fragomeno",
-      "firstName": "Abdallah",
+      "name": "Alex Mirambell",
+      "firstName": "Alex",
       "team": "Chez",
-      "month": "November",
-      "day": 21,
-      "dateStr": "November 21",
-      "daysUntil": 0,
-      "isToday": true
+      "month": "December",
+      "day": 23,
+      "dateStr": "December 23",
+      "daysUntil": 21,
+      "isToday": false
     },
     {
-      "name": "Mairelys Gonzalez",
-      "firstName": "Mairelys",
-      "team": "Elev8",
-      "month": "November",
-      "day": 21,
-      "dateStr": "November 21",
-      "daysUntil": 0,
-      "isToday": true
-    },
-    {
-      "name": "Christian Padron",
-      "firstName": "Christian",
-      "team": "Chez",
-      "month": "November",
-      "day": 22,
-      "dateStr": "November 22",
-      "daysUntil": 0,
-      "isToday": true
+      "name": "Yenelis Martinez",
+      "firstName": "Yenelis",
+      "team": "Lo",
+      "month": "December",
+      "day": 30,
+      "dateStr": "December 30",
+      "daysUntil": 28,
+      "isToday": false
     }
   ],
-  "anniversaries": [
-    {
-      "name": "Mario Cabrera Jr.",
-      "firstName": "Mario",
-      "team": "Cabrera",
-      "month": "November",
-      "day": 24,
-      "dateStr": "November 24",
-      "years": 2,
-      "daysUntil": 0,
-      "isToday": true
-    }
-  ]
+  "anniversaries": []
 }
