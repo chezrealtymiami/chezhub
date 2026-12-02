@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T22:36:07.963Z",
+  "lastUpdated": "2026-12-02T23:36:09.092Z",
   "agents": [
     {
       "slug": "mariana",
@@ -52,9 +52,9 @@
       "group": "Chez Team",
       "startDate": "2026-11-17",
       "photo": "CLARIBEL%20PURCELL.png",
-      "stepsCompleted": 11,
+      "stepsCompleted": 12,
       "totalSteps": 15,
-      "pct": 73,
+      "pct": 80,
       "status": "In Progress"
     }
   ]
