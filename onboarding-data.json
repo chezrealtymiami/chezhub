@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T18:36:09.355Z",
+  "lastUpdated": "2026-12-03T19:36:08.457Z",
   "agents": [
     {
       "slug": "mariana",
@@ -38,9 +38,9 @@
       "group": "Chez Team",
       "startDate": "2026-10-23",
       "photo": "DAVID%20LINARES.png",
-      "stepsCompleted": 6,
+      "stepsCompleted": 9,
       "totalSteps": 15,
-      "pct": 40,
+      "pct": 60,
       "status": "In Progress"
     },
     {
