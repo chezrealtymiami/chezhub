@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T10:50:35.014Z",
+  "lastUpdated": "2026-12-04T10:50:35.587Z",
   "birthdays": [
     {
       "name": "Mariana De Barros",
@@ -8,7 +8,7 @@
       "month": "December",
       "day": 11,
       "dateStr": "December 11",
-      "daysUntil": 7,
+      "daysUntil": 6,
       "isToday": false
     },
     {
@@ -18,7 +18,7 @@
       "month": "December",
       "day": 23,
       "dateStr": "December 23",
-      "daysUntil": 19,
+      "daysUntil": 18,
       "isToday": false
     },
     {
@@ -28,7 +28,7 @@
       "month": "December",
       "day": 30,
       "dateStr": "December 30",
-      "daysUntil": 26,
+      "daysUntil": 25,
       "isToday": false
     }
   ],
