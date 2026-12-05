@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T18:36:09.044Z",
+  "lastUpdated": "2026-12-05T19:36:10.416Z",
   "agents": [
     {
       "slug": "mariana",
@@ -41,20 +41,6 @@
       "stepsCompleted": 9,
       "totalSteps": 15,
       "pct": 60,
-      "status": "In Progress"
-    },
-    {
-      "slug": "claribel",
-      "name": "Claribel Purcell",
-      "first": "Claribel",
-      "email": "claribel@chezre.com",
-      "initials": "CP",
-      "group": "Chez Team",
-      "startDate": "2026-11-17",
-      "photo": "CLARIBEL%20PURCELL.png",
-      "stepsCompleted": 14,
-      "totalSteps": 15,
-      "pct": 93,
       "status": "In Progress"
     }
   ]
