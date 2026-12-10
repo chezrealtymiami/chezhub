@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T10:50:33.650Z",
+  "lastUpdated": "2026-12-10T10:50:34.348Z",
   "birthdays": [
     {
       "name": "Mariana De Barros",
@@ -8,8 +8,8 @@
       "month": "December",
       "day": 11,
       "dateStr": "December 11",
-      "daysUntil": 1,
-      "isToday": false
+      "daysUntil": 0,
+      "isToday": true
     },
     {
       "name": "Alex Mirambell",
@@ -18,7 +18,7 @@
       "month": "December",
       "day": 23,
       "dateStr": "December 23",
-      "daysUntil": 13,
+      "daysUntil": 12,
       "isToday": false
     },
     {
@@ -28,7 +28,7 @@
       "month": "December",
       "day": 30,
       "dateStr": "December 30",
-      "daysUntil": 20,
+      "daysUntil": 19,
       "isToday": false
     }
   ],
