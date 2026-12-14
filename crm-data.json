@@ -1,30 +1,12 @@
 {
-  "lastUpdated": "2026-12-12T18:02:12.000Z",
-  "teamCompliance": 72.3,
+  "lastUpdated": "2026-12-13T18:02:01.000Z",
+  "teamCompliance": 68.6,
   "agents": [
     {
-      "name": "Jennifer Miranda",
+      "name": "Moulay Alaoui",
       "score": 100,
-      "totalRecords": 40,
-      "compliant": 40,
-      "atRisk": 0,
-      "neglected": 0,
-      "status": "Meets Standard"
-    },
-    {
-      "name": "Dani Urrutia",
-      "score": 100,
-      "totalRecords": 13,
-      "compliant": 13,
-      "atRisk": 0,
-      "neglected": 0,
-      "status": "Meets Standard"
-    },
-    {
-      "name": "Jeny Campos",
-      "score": 100,
-      "totalRecords": 10,
-      "compliant": 10,
+      "totalRecords": 31,
+      "compliant": 31,
       "atRisk": 0,
       "neglected": 0,
       "status": "Meets Standard"
@@ -39,56 +21,47 @@
       "status": "Meets Standard"
     },
     {
-      "name": "Moulay Alaoui",
-      "score": 96.67,
-      "totalRecords": 30,
-      "compliant": 29,
+      "name": "Dani Urrutia",
+      "score": 92.31,
+      "totalRecords": 13,
+      "compliant": 12,
+      "atRisk": 1,
+      "neglected": 0,
+      "status": "Meets Standard"
+    },
+    {
+      "name": "Jeny Campos",
+      "score": 90,
+      "totalRecords": 10,
+      "compliant": 9,
       "atRisk": 1,
       "neglected": 0,
       "status": "Meets Standard"
     },
     {
       "name": "Yeni Martinez",
-      "score": 91.18,
+      "score": 88.24,
       "totalRecords": 68,
-      "compliant": 62,
+      "compliant": 60,
       "atRisk": 4,
-      "neglected": 2,
+      "neglected": 4,
       "status": "Meets Standard"
     },
     {
       "name": "Yenelis Martinez",
-      "score": 90.91,
+      "score": 87.88,
       "totalRecords": 33,
-      "compliant": 30,
+      "compliant": 29,
       "atRisk": 3,
-      "neglected": 0,
-      "status": "Meets Standard"
-    },
-    {
-      "name": "Maribel Reyes",
-      "score": 90.48,
-      "totalRecords": 21,
-      "compliant": 19,
-      "atRisk": 2,
-      "neglected": 0,
-      "status": "Meets Standard"
-    },
-    {
-      "name": "Krystal Green-Bergnes",
-      "score": 88.46,
-      "totalRecords": 26,
-      "compliant": 23,
-      "atRisk": 2,
       "neglected": 1,
       "status": "Meets Standard"
     },
     {
       "name": "Johana Cabrera",
-      "score": 87.06,
-      "totalRecords": 85,
+      "score": 86.05,
+      "totalRecords": 86,
       "compliant": 74,
-      "atRisk": 10,
+      "atRisk": 11,
       "neglected": 1,
       "status": "Meets Standard"
     },
@@ -102,21 +75,30 @@
       "status": "Meets Standard"
     },
     {
+      "name": "Maribel Reyes",
+      "score": 80.95,
+      "totalRecords": 21,
+      "compliant": 17,
+      "atRisk": 3,
+      "neglected": 1,
+      "status": "Meets Standard"
+    },
+    {
       "name": "Laurie Moreno",
-      "score": 81.48,
-      "totalRecords": 54,
+      "score": 80,
+      "totalRecords": 55,
       "compliant": 44,
-      "atRisk": 2,
-      "neglected": 8,
+      "atRisk": 5,
+      "neglected": 6,
       "status": "Meets Standard"
     },
     {
       "name": "Christian Padron",
-      "score": 78.57,
-      "totalRecords": 224,
-      "compliant": 176,
-      "atRisk": 44,
-      "neglected": 4,
+      "score": 76.44,
+      "totalRecords": 225,
+      "compliant": 172,
+      "atRisk": 46,
+      "neglected": 7,
       "status": "Below Standard"
     },
     {
@@ -129,30 +111,12 @@
       "status": "Below Standard"
     },
     {
-      "name": "Abdallah Fragomeno",
-      "score": 73.68,
-      "totalRecords": 19,
-      "compliant": 14,
-      "atRisk": 2,
-      "neglected": 3,
-      "status": "Below Standard"
-    },
-    {
-      "name": "Camila Ciochon",
-      "score": 68.29,
-      "totalRecords": 41,
-      "compliant": 28,
+      "name": "Krystal Green-Bergnes",
+      "score": 73.08,
+      "totalRecords": 26,
+      "compliant": 19,
       "atRisk": 6,
-      "neglected": 7,
-      "status": "Below Standard"
-    },
-    {
-      "name": "Alex Mirambell",
-      "score": 68.18,
-      "totalRecords": 22,
-      "compliant": 15,
-      "atRisk": 1,
-      "neglected": 6,
+      "neglected": 1,
       "status": "Below Standard"
     },
     {
@@ -165,12 +129,39 @@
       "status": "Below Standard"
     },
     {
-      "name": "Ruben Grana",
-      "score": 57.89,
+      "name": "Camila Ciochon",
+      "score": 65.85,
+      "totalRecords": 41,
+      "compliant": 27,
+      "atRisk": 6,
+      "neglected": 8,
+      "status": "Below Standard"
+    },
+    {
+      "name": "Alex Mirambell",
+      "score": 63.64,
+      "totalRecords": 22,
+      "compliant": 14,
+      "atRisk": 1,
+      "neglected": 7,
+      "status": "Below Standard"
+    },
+    {
+      "name": "Abdallah Fragomeno",
+      "score": 63.16,
       "totalRecords": 19,
-      "compliant": 11,
-      "atRisk": 2,
-      "neglected": 6,
+      "compliant": 12,
+      "atRisk": 4,
+      "neglected": 3,
+      "status": "Below Standard"
+    },
+    {
+      "name": "Jennifer Miranda",
+      "score": 62.5,
+      "totalRecords": 40,
+      "compliant": 25,
+      "atRisk": 15,
+      "neglected": 0,
       "status": "Below Standard"
     },
     {
@@ -192,20 +183,29 @@
       "status": "Below Standard"
     },
     {
+      "name": "Ruben Grana",
+      "score": 47.37,
+      "totalRecords": 19,
+      "compliant": 9,
+      "atRisk": 3,
+      "neglected": 7,
+      "status": "Below Standard"
+    },
+    {
       "name": "Brian Leon",
-      "score": 44.68,
+      "score": 42.55,
       "totalRecords": 47,
-      "compliant": 21,
-      "atRisk": 2,
-      "neglected": 24,
+      "compliant": 20,
+      "atRisk": 1,
+      "neglected": 26,
       "status": "Below Standard"
     },
     {
       "name": "Jennifer Avila",
-      "score": 30.77,
+      "score": 23.08,
       "totalRecords": 13,
-      "compliant": 4,
-      "atRisk": 4,
+      "compliant": 3,
+      "atRisk": 5,
       "neglected": 5,
       "status": "Below Standard"
     },
