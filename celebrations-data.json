@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T10:50:34.345Z",
+  "lastUpdated": "2026-12-21T10:50:34.623Z",
   "birthdays": [
     {
       "name": "Mariana De Barros",
@@ -18,7 +18,7 @@
       "month": "December",
       "day": 23,
       "dateStr": "December 23",
-      "daysUntil": 2,
+      "daysUntil": 1,
       "isToday": false
     },
     {
@@ -28,7 +28,7 @@
       "month": "December",
       "day": 30,
       "dateStr": "December 30",
-      "daysUntil": 9,
+      "daysUntil": 8,
       "isToday": false
     }
   ],
@@ -40,6 +40,17 @@
       "month": "December",
       "day": 19,
       "dateStr": "December 19",
+      "years": 1,
+      "daysUntil": 0,
+      "isToday": true
+    },
+    {
+      "name": "Danielle Urrutia",
+      "firstName": "Danielle",
+      "team": "Chez",
+      "month": "December",
+      "day": 21,
+      "dateStr": "December 21",
       "years": 1,
       "daysUntil": 0,
       "isToday": true
