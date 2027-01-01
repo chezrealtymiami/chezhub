@@ -1,59 +1,61 @@
 {
-  "lastUpdated": "2026-12-31T10:50:33.984Z",
+  "lastUpdated": "2027-01-01T10:50:34.429Z",
   "birthdays": [
     {
-      "name": "Mariana De Barros",
-      "firstName": "Mariana",
-      "team": "Chez",
-      "month": "December",
-      "day": 11,
-      "dateStr": "December 11",
-      "daysUntil": 0,
-      "isToday": true
-    },
-    {
-      "name": "Alex Mirambell",
-      "firstName": "Alex",
-      "team": "Chez",
-      "month": "December",
-      "day": 23,
-      "dateStr": "December 23",
-      "daysUntil": 0,
-      "isToday": true
-    },
-    {
-      "name": "Yenelis Martinez",
-      "firstName": "Yenelis",
+      "name": "Johana Cabrera",
+      "firstName": "Johana",
       "team": "Lo",
-      "month": "December",
-      "day": 30,
-      "dateStr": "December 30",
-      "daysUntil": 0,
-      "isToday": true
+      "month": "January",
+      "day": 6,
+      "dateStr": "January 6",
+      "daysUntil": 4,
+      "isToday": false
     }
   ],
   "anniversaries": [
     {
-      "name": "Yenelis Martinez",
-      "firstName": "Yenelis",
-      "team": "Lo",
-      "month": "December",
-      "day": 19,
-      "dateStr": "December 19",
+      "name": "Mario Cabrera Sr.",
+      "firstName": "Mario",
+      "team": "Cabrera",
+      "month": "January",
+      "day": 3,
+      "dateStr": "January 3",
       "years": 1,
-      "daysUntil": 0,
-      "isToday": true
+      "daysUntil": 1,
+      "isToday": false
     },
     {
-      "name": "Danielle Urrutia",
-      "firstName": "Danielle",
+      "name": "Alexander Novo",
+      "firstName": "Alexander",
       "team": "Chez",
-      "month": "December",
-      "day": 21,
-      "dateStr": "December 21",
+      "month": "January",
+      "day": 17,
+      "dateStr": "January 17",
+      "years": 3,
+      "daysUntil": 15,
+      "isToday": false
+    },
+    {
+      "name": "Jessica Alvarez-Ducos",
+      "firstName": "Jessica",
+      "team": "Chez",
+      "month": "January",
+      "day": 17,
+      "dateStr": "January 17",
       "years": 1,
-      "daysUntil": 0,
-      "isToday": true
+      "daysUntil": 15,
+      "isToday": false
+    },
+    {
+      "name": "Brian Leon",
+      "firstName": "Brian",
+      "team": "Chez",
+      "month": "January",
+      "day": 25,
+      "dateStr": "January 25",
+      "years": 2,
+      "daysUntil": 23,
+      "isToday": false
     }
   ]
 }
